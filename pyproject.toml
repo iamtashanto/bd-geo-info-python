@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bd-geo-info"
+version = "1.0.0"
+description = "Offline Bangladesh geography, bilingual address search and postal lookup"
+requires-python = ">=3.10"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "TA Shanto"}]
+keywords = ["bangladesh", "geography", "bangla", "postcode", "address"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://bdgeoinfo.tashanto.com/"
+Repository = "https://github.com/iamtashanto/bd-geo-info-python"
+Issues = "https://github.com/iamtashanto/bd-geo-info-python/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+bd_geo_info = ["data/*.json"]
