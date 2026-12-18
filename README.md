@@ -2,10 +2,10 @@
 
 Offline Bangladesh geography, place names and postal codes for Python 3.10+. The package bundles the six original data files from [bd-geo-info 5.3.1 for npm](https://www.npmjs.com/package/bd-geo-info/v/5.3.1) and uses the Python standard library at runtime. It works in Django, FastAPI, notebooks and standalone scripts.
 
-Install the tagged version from GitHub.
+Install from PyPI. The Python import name is `bd_geo_info`.
 
 ```sh
-python -m pip install "bd-geo-info @ git+https://github.com/iamtashanto/bd-geo-info-python.git@v1.0.0"
+python -m pip install iamtashanto-bd-geo-info
 ```
 
 ```python
