@@ -31,6 +31,8 @@ print(upazilas[:3], offices, kuakata["latitude"])
 
 Address dictionaries use `division`, `district`, `upazila`, `union`, `post_code` and `street`. Each field is optional. Administrative and postal lookup rows retain field names from the upstream JSON. Search results expose `division_id`, `district_id`, `upazila_id`, `post_code` and `post_office` where applicable.
 
+[Official packages and examples](https://bdgeoinfo.tashanto.com/packages) · [Data and downloads](https://bdgeoinfo.tashanto.com/data)
+
 ## Data and attribution
 
 See the [December 2026 data audit](https://github.com/iamtashanto/bd-geo-info/blob/main/audit/2026-12-18.md) for sources, corrections and known coverage gaps.
