@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2
+
+- Sync the December 2026 audited dataset with bd-geo-info 5.3.2.
+- Update gazetted union assignments, postcodes, and named places.
+
 ## 1.0.1
 
 - Use the PyPI distribution name `iamtashanto-bd-geo-info`. The import path is `bd_geo_info`.

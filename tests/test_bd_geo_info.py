@@ -17,8 +17,8 @@ class GeographyTests(unittest.TestCase):
         self.assertEqual(len(divisions), 8)
         self.assertEqual(len(districts), 64)
         self.assertEqual(len(upazilas), 610)
-        self.assertEqual(sum(len(upazila["unions"]) for upazila in upazilas), 4540)
-        self.assertEqual(len(geo.get_post_codes()), 1324)
+        self.assertEqual(sum(len(upazila["unions"]) for upazila in upazilas), 4568)
+        self.assertEqual(len(geo.get_post_codes()), 1355)
         places = json.loads(
             files("bd_geo_info")
             .joinpath("data", "bd-places.json")
@@ -30,7 +30,7 @@ class GeographyTests(unittest.TestCase):
                 for group in ("byDistrict", "byUpazila")
                 for rows in places[group].values()
             ),
-            47813,
+            49831,
         )
         self.assertIn(
             {"value": "3", "label": "ঢাকা"}, geo.options(geo.get_divisions(), "bn")

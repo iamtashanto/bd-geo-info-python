@@ -1,6 +1,6 @@
 # BD Geo Info for Python
 
-Offline Bangladesh geography, place names and postal codes for Python 3.10+. The package bundles the six original data files from [bd-geo-info 5.3.1 for npm](https://www.npmjs.com/package/bd-geo-info/v/5.3.1) and uses the Python standard library at runtime. It works in Django, FastAPI, notebooks and standalone scripts.
+Offline Bangladesh geography, place names and postal codes for Python 3.10+. The package bundles the six original data files from [bd-geo-info 5.3.2 for npm](https://www.npmjs.com/package/bd-geo-info/v/5.3.2) and uses the Python standard library at runtime. It works in Django, FastAPI, notebooks and standalone scripts.
 
 Install from PyPI. The Python import name is `bd_geo_info`.
 
@@ -33,7 +33,9 @@ Address dictionaries use `division`, `district`, `upazila`, `union`, `post_code`
 
 ## Data and attribution
 
-The snapshot includes 8 divisions, 64 districts, 610 upazila records, 4,540 unions, 1,324 postal entries and 47,813 named places. Administrative IDs come from the npm snapshot. Credit [GeoNames](https://www.geonames.org/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) when displaying named places. Some Bangla place names are transliterated. Package code is MIT-licensed.
+See the [December 2026 data audit](https://github.com/iamtashanto/bd-geo-info/blob/main/audit/2026-12-18.md) for sources, corrections and known coverage gaps.
+
+The snapshot includes 8 divisions, 64 districts, 610 subdistrict records, including 500 official upazilas, 4,568 unions, 1,355 postal entries and 49,831 named places. Administrative IDs come from the npm snapshot. Credit [GeoNames](https://www.geonames.org/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) when displaying named places. Some Bangla place names are transliterated. Package code is MIT-licensed.
 
 ## Development
 

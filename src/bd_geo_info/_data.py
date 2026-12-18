@@ -9,6 +9,8 @@ from importlib.resources import files
 _PUNCTUATION = re.compile(r"[^a-z0-9_\u0980-\u09ff]+")
 _ALIASES = {
     "barishal": "barisal",
+    "bhully": "bhulli",
+    "ভুল্লী": "ভূল্লী",
     "chittagong": "chattagram",
     "chattogram": "chattagram",
     "comilla": "cumilla",
