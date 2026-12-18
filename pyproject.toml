@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "iamtashanto-bd-geo-info"
-version = "1.0.2"
+version = "1.0.3"
 description = "Offline Bangladesh geography, bilingual address search and postal lookup"
 requires-python = ">=3.10"
 readme = "README.md"

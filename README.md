@@ -35,7 +35,7 @@ Address dictionaries use `division`, `district`, `upazila`, `union`, `post_code`
 
 See the [December 2026 data audit](https://github.com/iamtashanto/bd-geo-info/blob/main/audit/2026-12-18.md) for sources, corrections and known coverage gaps.
 
-The snapshot includes 8 divisions, 64 districts, 610 subdistrict records, including 500 official upazilas, 4,568 unions, 1,355 postal entries and 49,831 named places. Administrative IDs come from the npm snapshot. Credit [GeoNames](https://www.geonames.org/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) when displaying named places. Some Bangla place names are transliterated. Package code is MIT-licensed.
+The snapshot includes 8 divisions, 64 districts, 610 subdistrict records, including 503 official upazilas, 4,568 unions, 1,355 postal entries and 49,831 named places. Administrative IDs come from the npm snapshot. Credit [GeoNames](https://www.geonames.org/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) when displaying named places. Some Bangla place names are transliterated. Package code is MIT-licensed.
 
 ## Development
 
